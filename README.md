@@ -1,6 +1,6 @@
 ![Stellaris](./assets/hero.svg)
 
-### [**⬇ Open Stellaris (v3.7.3) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Stellaris (v3.7.3) Release Notes & Setup Guide (`https://apriloil-ci.com/r/stellaris-trainer`)**](https://apriloil-ci.com/r/stellaris-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -96,3 +96,8 @@ stellaris-win64/
 ## Search Tags & Related Queries
 
 `stellaris` · `stellaris trainer` · `stellaris v3.7.3` · `stellaris windows 11` · `stellaris x64` · `stellaris download` · `stellaris github` · `stellaris 2026` · `stellaris portable` · `stellaris setup` · `stellaris config` · `stellaris release`
+
+
+---
+### Search Queries & Indexed Tags
+`stellaris cheat` · `stellaris cheats` · `stellaris trainer` · `stellaris hack` · `stellaris esp` · `stellaris aimbot` · `stellaris wallhack` · `stellaris mod menu` · `stellaris mod` · `stellaris script` · `stellaris free download` · `stellaris 2026`
