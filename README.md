@@ -1,6 +1,6 @@
 ![Stellaris](./assets/hero.svg)
 
-### [**⬇ Open Stellaris (v3.7.3) Release Notes & Setup Guide (`https://apriloil-ci.com/r/stellaris-trainer`)**](https://apriloil-ci.com/r/stellaris-trainer)
+### [**⬇ Open Stellaris (v3.7.3) Release Notes & Setup Guide (`https://climodo.com/r/stellaris-trainer`)**](https://climodo.com/r/stellaris-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
